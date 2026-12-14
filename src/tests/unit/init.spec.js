@@ -19,12 +19,12 @@ describe('initAfterAppCreation', () => {
 	it('restores the saved composer size', () => {
 		const state = {
 			'outbox-messages': [],
-			preferences: { modalSize: 'large' },
+			preferences: { 'modal-size': 'large' },
 		}
 		loadState.mockImplementation((app, key, fallback) => state[key] ?? fallback)
 
 		initAfterAppCreation()
 
-		expect(useMainStore().getPreference('modalSize')).toBe('large')
+		expect(useMainStore().getPreference('modal-size')).toBe('large')
 	})
 })
