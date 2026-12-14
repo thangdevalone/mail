@@ -17,7 +17,7 @@ describe('initAfterAppCreation', () => {
 	})
 
 	it.each([
-		['modalSize', 'large'],
+		['modal-size', 'large'],
 		['reply-mode', 'bottom'],
 	])('restores the saved preference %s', (preference, value) => {
 		const state = {
